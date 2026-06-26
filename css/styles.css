@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-de-fondo: #0B0F19;
+    --colo-de-fondo-secundario: #1E293B;
+    --color-de-titulos: #F8FAFC;
+    --color-de-enlace: #1E293B;
+    --color-de-texto: #94A3B8;
+    --color-detalles: #76C043;
+    --transiciones: #7000FF;
+}
+
+body{
+    background: var(--color-de-fondo);
+    color: var(--color-de-texto);
+    font-family: "Inter", sans-serif;
+    padding: 40px;
+}
+
+section{
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+h2{
+    font-family: "Space Grotesk", sans-serif;
+    color: var(--color-de-titulos);
+    margin-bottom: 20px;
+}
+
+/*  HEADER  */
+
+.header{
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.header__title{
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 3rem;
+    color: var(--color-detalles);
+    letter-spacing: 3px;
+}
+
+.header__subtitle{
+    margin-top: 10px;
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+/*  PRESENTACIÓN  */
+
+.presentation__title{
+    text-decoration: underline;
+}
+
+.presentation__text{
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    text-align: justify;
+    text-align-last: center;
+    text-indent: 40px;
+    letter-spacing: 1px;
+    word-spacing: 4px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/*  CATEGORÍAS  */
+
+.categories__list{
+    list-style: square;
+    padding-left: 30px;
+}
+
+.categories__item{
+    padding: 8px;
+    color: var(--color-detalles);
+    font-weight: bold;
+}
+
+/*  TABLA  */
+
+.courses__table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.courses__head{
+    background: var(--color-detalles);
+}
+
+.courses__heading{
+    color: white;
+    padding: 15px;
+    border: 2px solid white;
+    text-align: center;
+}
+
+.courses__body{
+    background: var(--colo-de-fondo-secundario);
+}
+
+.courses__row:hover{
+    background: rgba(118,192,67,.15);
+}
+
+.courses__cell{
+    padding: 15px;
+    border: 1px solid var(--color-detalles);
+    text-align: center;
+}
+
+/*  DATO CURIOSO  */
+
+.fact__box{
+    margin: 40px;
+    padding: 30px;
+    border: 5px dashed var(--color-detalles);
+    border-radius: 15px;
+    background: var(--colo-de-fondo-secundario);
+}
+
+.fact__text{
+    line-height: 1.8;
+}
+
+/*  OVERFLOW  */
+
+.overflow__box{
+    width: 300px;
+    height: 150px;
+    overflow: auto;
+    padding: 20px;
+    border: 2px solid var(--color-detalles);
+    background: var(--colo-de-fondo-secundario);
+}
+
+
+/*  VERTICAL ALIGN  */
+
+.align__table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.align__table td{
+    border: 1px solid var(--color-detalles);
+    height: 100px;
+    padding: 10px;
+}
+
+.align__cell--top{
+    vertical-align: top;
+}
+
+.align__cell--middle{
+    vertical-align: middle;
+}
+
+.align__cell--bottom{
+    vertical-align: bottom;
+}
+
+/*  COLAPSO DE MÁRGENES  */
+
+.margin__title{
+    margin-bottom: 20px;
+}
+
+.margin__box{
+    background: var(--colo-de-fondo-secundario);
+    border: 2px solid var(--color-detalles);
+    border-radius: 10px;
+    padding: 25px;
+
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.margin__subtitle{
+    font-family: "Space Grotesk", sans-serif;
+    color: var(--color-detalles);
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.margin__text{
+    font-family: "Inter", sans-serif;
+    color: var(--color-de-texto);
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/*  FOOTER  */
+
+.footer{
+    margin-top: 60px;
+    text-align: center;
+    border-top: 2px solid var(--color-detalles);
+    padding-top: 20px;
+}
+
+.footer__text{
+    color: var(--color-texto);
+}
